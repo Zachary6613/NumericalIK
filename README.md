@@ -134,3 +134,7 @@ NumericalIK::Solver solver(model, options);
 - CMake 3.20+
 - C++17
 - Qt 6 Core、Gui
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE)。
